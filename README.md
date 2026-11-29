@@ -2,10 +2,6 @@
 Repo link:
 https://github.com/AwaisWattoo/Mario-Game
 
-Student name 	Roll no 	description
-irtaza	25F-0547	
-Awais 	25F-0516	
-
 Team Members:
 1.	Irtaza Ali
 2.	Awais 
