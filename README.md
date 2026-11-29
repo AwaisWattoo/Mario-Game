@@ -6,8 +6,6 @@ Student name 	Roll no 	description
 irtaza	25F-0547	
 Awais 	25F-0516	
 
-Declaration of Originality:
-We hereby declare that this project is our original work and has been completed by our team members. All information and work included in this project are our own.
 Team Members:
 1.	Irtaza Ali
 2.	Awais 
